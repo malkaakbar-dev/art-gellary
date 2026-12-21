@@ -1,0 +1,6 @@
+{
+  "name": "ART WORLD — Luxury Contemporary Art Gallery",
+  "description": "An ultra-animated luxury contemporary art gallery showcasing impasto oil paintings, gold-leaf works, and original anime-style sketches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
